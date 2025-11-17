@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather DashBoard</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dash-container">
+    <div class="header">
+      <div class="logo-container">
+        <img class="myLogo" src="img/Myclimat.png" alt="MyLogo">
+        <p>IClimat</p>
+      </div>
+      <form class="weatherForm">
+        <input type="text" class="inputCity" id="inputCity"
+        placeholder="Search City">
+        <button class="searchCity" type="Submit"></button>
+      </form>
+    </div>
+    <div class="infos-container">
+      <div class="today-info">
+        <div class="cityNow">
+          <div class="cityNow-infos">
+            <p class="citynow-name">Marrakech</p>
+            <p class="citynow-humidity">Humidity: 80%</p>
+            <p class="citynow-temp">31°C</p>
+          </div>
+          <div class="cityNow-icon">
+            <p class="cityIcon-now">☀️</p>
+          </div>
+        </div>
+        <div class="today-forcast">
+          <div class="forcast-title">TODAY'S FORCAST</div>
+          <div class="forcasts-infos">
+            <div class="forcast-time">
+              <p class="time">06:00 AM</p>
+              <div class="icon-forcast">
+                ☁️
+              </div>
+              <div class="temp-forcast">28°C</div>
+            </div>
+            <div class="forcast-time">
+              <p class="time">09:00 AM</p>
+              <div class="icon-forcast">
+                ⛅
+              </div>
+              <div class="temp-forcast">30°C</div>
+            </div>
+            <div class="forcast-time">
+              <p class="time">12:00 PM</p>
+              <div class="icon-forcast">
+                ☀️
+              </div>
+              <div class="temp-forcast">34°C</div>
+            </div>
+            <div class="forcast-time">
+              <p class="time">03:00 PM</p>
+              <div class="icon-forcast">
+                ☀️
+              </div>
+              <div class="temp-forcast">32°C</div>
+            </div>
+            <div class="forcast-time">
+              <p class="time">06:00 PM</p>
+              <div class="icon-forcast">
+                ☀️
+              </div>
+              <div class="temp-forcast">30°C</div>
+            </div>
+            <div class="forcast-time">
+              <p class="time">09:00 PM</p>
+              <div class="icon-forcast">
+                🌦️
+              </div>
+              <div class="temp-forcast">26°C</div>
+            </div>
+          </div>
+        </div>
+        <div class="AirConditions">
+          <div class="air-header">
+            <div class="AirConditions-title">AIR CONDITIONS</div>
+            <button class="see-more">See More</button>
+          </div>
+          <div class="Airconditions-infos">
+            <div class="condition">
+              <div class="condition1">
+                <div class="condition1-header">
+                  <img class="condition-img" src="img/thermostat.png" alt="">
+                  <p class="conditin1-text">Real Feel</p>
+                </div>
+                <p class="condition1-value">31°C</p>
+              </div>
+              <div class="condition2">
+                <div class="condition2-header">
+                  <img class="condition-img" src="img/wind.png" alt="">
+                  <p class="conditin2-text">Wind</p>
+                </div>
+                <p class="condition2-value">0.2km/h</p>
+              </div>
+            </div>
+            <div class="condition">
+              <div class="condition3">
+                <div class="condition3-header">
+                  <img class="condition-img" src="img/chanceOfRain.png" alt="">
+                  <p class="conditin3-text">Air Direction</p>
+                </div>
+                <p class="condition3-value">0 mm</p>
+              </div>
+              <div class="condition4">
+                <div class="condition4-header">
+                  <img class="condition-img" src="img/uv.png" alt="">
+                  <p class="conditin4-text">Pressure Hpa</p>
+                </div>
+                <p class="condition4-value">3</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nextSeven-info">
+        <div class="sevenDays-title">7-DAY FORCAST</div>
+        <div class="sevenDays-forcast">
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ☀️<span class="day-stat">Sunny</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ☀️<span class="day-stat">Sunny</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ☀️<span class="day-stat">Sunny</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ⛅<span class="day-stat">Cloudy</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ⛅<span class="day-stat">Cloudy</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                🌦️<span class="day-stat">Rainy</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+          <div class="day-forcast">
+            <p class="day">Today</p>
+              <div class="icon-forcast-day">
+                ☀️<span class="day-stat">Sunny</span>
+              </div>
+              <div class="temp-forcast-day">30<span class="day-min-temp">/19</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
